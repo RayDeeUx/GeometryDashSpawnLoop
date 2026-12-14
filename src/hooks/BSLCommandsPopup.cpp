@@ -37,15 +37,15 @@ void BSLCommandsPopup::addCommandButton(const char* p0, EditorCommand p1) {
     }
 }
 
-void BSLCommandsPopup::onCommand(cocos2d::CCObject *sender) {
+void BSLCommandsPopup::onCommand(cocos2d::CCObject* sender) {
     CCNode* node=(CCNode*)sender;
     BSLEditorUI* UI = (BSLEditorUI*)m_editorUI;
-    if (node!=nullptr) {
-        if (node->getID()=="minimal-spawn-loop"_spr) {
+    if (node) {
+        if (node->getID() == "minimal-spawn-loop"_spr) {
             UI->optLoop();
             return;
         }
-        if (node->getID()=="boilerplate-spawn-loop"_spr) {
+        if (node->getID() == "boilerplate-spawn-loop"_spr) {
             UI->bpLoop();
             return;
         }
